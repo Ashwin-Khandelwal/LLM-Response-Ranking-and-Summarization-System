@@ -1,0 +1,29 @@
+# Core dependencies
+streamlit
+ollama
+pandas
+psutil
+plotly
+
+# Vector Database Options (install as needed)
+# Primary - Qdrant
+qdrant-client
+
+# Optional - ChromaDB
+chromadb
+
+# Optional - FAISS
+faiss-cpu  # or faiss-gpu for GPU support
+
+# Document processing
+PyPDF2
+python-docx
+openpyxl
+
+# Chunking / document partitioning (used by chunking.py)
+unstructured
+langchain-text-splitters
+
+# Additional utilities
+numpy
+scikit-learn
